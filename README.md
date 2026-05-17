@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi 👋 I'm Mostafa Ebrahimi
 
-<!--
-**MeHunter2004/MeHunter2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Engineering student at Ferdowsi University of Mashhad
+🐍 Python Developer | AI & Machine Learning Enthusiast | Trader
 
-Here are some ideas to get you started:
+I am a computer engineering student passionate about the intersection of Software Engineering and Artificial Intelligence. 
+Currently exploring Machine Learning models and their applications in data analysis and automated trading.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Technical Skills
+
+- **Languages:** Python (Advanced), C++, Java
+- **AI & ML (Basics):** Decision Trees, SVM, Neural Networks (NN)
+- **Data Science:** NumPy, Pandas, Matplotlib
+- **Concepts:** OOP, Problem Solving, Algorithmic Thinking
+
+---
+
+## 📂 Featured Projects
+
+🔹 **AI-Powered Trading Backtester** (Coming Soon)
+A trading system integrating ML models for signal prediction and backtesting.
+
+🔹 **Machine Learning Model Implementations**
+Implementing core ML algorithms (SVM, Decision Trees) from scratch to understand the mathematics behind them.
+
+🔹 **Python CLI To-Do List**
+A clean-code approach to task management using Python.
+
+---
+
+## 📚 Currently Learning
+
+- **Deep Learning:** Developing a deeper understanding of Neural Networks and Transformers.
+- **LLM Integration:** Building applications using OpenAI/HuggingFace APIs and LangChain.
+- **Backend Systems:** Building APIs to serve AI models (Flask/FastAPI).
+
+---
+
+## 📜 Certifications
+- Python Fundamentals – Quera College (Perfect Score)
+- Advanced Python & OOP – Quera College (Perfect Score)
